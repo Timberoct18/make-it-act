@@ -2,11 +2,20 @@
 
 ![System Flowchart](System_Flowchart.png)
 
-Base API URL: https://no4dmi51r4.execute-api.us-east-1.amazonaws.com
 
-Payment Endpoint: POST /mcp/payments
+## Deployed API & Authentication
 
-Deployment Verification: The deployed payments endpoint was tested using check_server.py, resulting in 10 passed, 0 failed integration tests. The API exposes seven HTTP routes for order processing, payments, tickets, runs, and approvals.
+**API Base URL:**
+https://no4dmi51r4.execute-api.us-east-1.amazonaws.com
+
+**Authentication Header:**
+x-lab-token
+
+**API Token:**
+vGjdsgEvYd6KDIF7vpNk_a0AC6iRkMDI
+
+**Deployment Verification:**
+10 integration tests passed, 0 failed.
 
 ## 2. Killed Run: Crash Recovery and Refund Verification
 
