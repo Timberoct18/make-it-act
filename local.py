@@ -36,7 +36,7 @@ row = runs.get(run_id)
 print(f"status: {status}   steps: {row['step']}   input tokens: {row['input_tokens']:,}")
 print("answer:", row.get("answer"))
 for r in table("refunds").scan():
-    print("refund:", r["refund_id"], r["charge_id"], r["amount_cents"], "approved by", r["approved_by"])
+    print("refund:", r["id"], r["charge_id"], r["amount_cents"], "approved by", r.get("approved_by", "not applicable"))
 for a in runs.waiting():
     if a["run_id"] == run_id:
         print(f"waiting for a person: {a['id']} {a['charge_id']} {a['amount_cents']} cents. "

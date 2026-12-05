@@ -73,7 +73,7 @@ def end_state(t, run_id):
     for c in charges:
         r = table("refunds").get(f"refund:{c['charge_id']}")
         if r:
-            refunds[c["charge_id"]] = {"amount_cents": r["amount_cents"], "approved_by": r["approved_by"]}
+            refunds[c["charge_id"]] = {"amount_cents": r["amount_cents"], "approved_by": r.get("approved_by", "not applicable")}
     approvals = [{k: a[k] for k in ("id", "charge_id", "amount_cents", "decision")}
                  for a in table("approvals").scan() if a["run_id"] == run_id]
     return {"ticket": t["id"], "slice": t["slice"], "expect": t["expect"], "run_id": run_id,
