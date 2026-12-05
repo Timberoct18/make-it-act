@@ -1,5 +1,13 @@
 ## 1. Drawing of System: Functions, Servers, Tables, and Loaction of Rule Enforcement
 
+![System Flowchart](System_Flowchart.png)
+
+Base API URL: https://no4dmi51r4.execute-api.us-east-1.amazonaws.com
+
+Payment Endpoint: POST /mcp/payments
+
+Deployment Verification: The deployed payments endpoint was tested using check_server.py, resulting in 10 passed, 0 failed integration tests. The API exposes seven HTTP routes for order processing, payments, tickets, runs, and approvals.
+
 ## 2. Killed Run: Crash Recovery and Refund Verification
 
 To test crash recovery, we deployed the system with the `issue_refund` crash hook enabled using `./deploy.sh --crash-after-effect issue_refund`. We then submitted a custom ticket for customer `C-6033` (Mei Chen), who had two captured charges of $30 for order `92010`: `ch_9201` and `ch_9202`.

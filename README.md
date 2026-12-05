@@ -4,6 +4,10 @@ AI Systems Engineering, P3. A refund agent on its own tool servers: it refunds a
 
 **The assignment is [PROJECT.md](PROJECT.md).**
 
+**The API URL: https://no4dmi51r4.execute-api.us-east-1.amazonaws.com/**
+
+This is a backend API, so it accepts HTTP requests through its documented endpoints.
+
 ## Setup
 
 ```bash
